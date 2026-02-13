@@ -1,0 +1,6 @@
+{
+  "businessName": "Your Business Name",
+  "promptVersion": "advanced",
+  "knowledgeBasePath": "./knowledge",
+  "escalationMessage": "I'll connect you with a human support agent."
+}
